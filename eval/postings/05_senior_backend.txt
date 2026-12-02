@@ -1,0 +1,10 @@
+Senior Backend Engineer, Pune
+
+Requirements:
+- Bachelor's degree in Computer Science or equivalent
+- 5+ years of professional software development experience
+- Expert in Java
+
+Bonus:
+- Kubernetes
+- AWS

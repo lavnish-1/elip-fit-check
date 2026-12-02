@@ -1,0 +1,67 @@
+{
+  "title": "Software Engineer Intern",
+  "company": null,
+  "internships_count": false,
+  "requirements": [
+    {
+      "type": "skill",
+      "value": "Python",
+      "hard": true,
+      "group": null,
+      "degree_level": null,
+      "accepts_in_progress": false,
+      "min_years": null,
+      "source_text": "Hands-on work with Python"
+    },
+    {
+      "type": "skill",
+      "value": "LLMs",
+      "hard": true,
+      "group": null,
+      "degree_level": null,
+      "accepts_in_progress": false,
+      "min_years": null,
+      "source_text": "Hands-on work with LLMs"
+    },
+    {
+      "type": "skill",
+      "value": "SQL",
+      "hard": false,
+      "group": null,
+      "degree_level": null,
+      "accepts_in_progress": false,
+      "min_years": null,
+      "source_text": "SQL"
+    },
+    {
+      "type": "skill",
+      "value": "Embeddings",
+      "hard": false,
+      "group": null,
+      "degree_level": null,
+      "accepts_in_progress": false,
+      "min_years": null,
+      "source_text": "Embeddings"
+    },
+    {
+      "type": "skill",
+      "value": "RAG",
+      "hard": false,
+      "group": null,
+      "degree_level": null,
+      "accepts_in_progress": false,
+      "min_years": null,
+      "source_text": "RAG pipelines"
+    },
+    {
+      "type": "skill",
+      "value": "Docker",
+      "hard": false,
+      "group": null,
+      "degree_level": null,
+      "accepts_in_progress": false,
+      "min_years": null,
+      "source_text": "Docker"
+    }
+  ]
+}

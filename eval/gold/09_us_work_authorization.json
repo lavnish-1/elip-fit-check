@@ -1,0 +1,37 @@
+{
+  "title": "Software Engineer, New Grad",
+  "company": null,
+  "internships_count": false,
+  "requirements": [
+    {
+      "type": "degree",
+      "value": "Bachelor's degree",
+      "hard": true,
+      "group": null,
+      "degree_level": "bachelor",
+      "accepts_in_progress": false,
+      "min_years": null,
+      "source_text": "Bachelor's degree in Computer Science or a related field"
+    },
+    {
+      "type": "other",
+      "value": "US work authorization",
+      "hard": true,
+      "group": null,
+      "degree_level": null,
+      "accepts_in_progress": false,
+      "min_years": null,
+      "source_text": "Must be authorized to work in the United States without sponsorship"
+    },
+    {
+      "type": "skill",
+      "value": "Python",
+      "hard": true,
+      "group": null,
+      "degree_level": null,
+      "accepts_in_progress": false,
+      "min_years": null,
+      "source_text": "Proficiency in Python"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fit check</title>
+<style>
+  :root { --ink:#1f2328; --muted:#6b7280; --line:#e5e7eb; --bg:#f7f7f8; --red:#c62828; --green:#1b7f3b; --amber:#a16207; --blue:#1d4ed8; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color:var(--ink); background:var(--bg); }
+  header { padding:20px 28px; background:#fff; border-bottom:1px solid var(--line); }
+  header h1 { margin:0; font-size:20px; }
+  header p { margin:4px 0 0; color:var(--muted); }
+  main { display:grid; grid-template-columns: minmax(320px, 440px) 1fr; gap:20px; padding:20px 28px; }
+  @media (max-width: 900px) { main { grid-template-columns: 1fr; } }
+  .card { background:#fff; border:1px solid var(--line); border-radius:12px; padding:16px; }
+  label { display:block; font-weight:600; margin:12px 0 6px; }
+  label:first-child { margin-top:0; }
+  textarea, input { width:100%; border:1px solid var(--line); border-radius:8px; padding:10px; font:13px/1.45 ui-monospace, Consolas, monospace; }
+  textarea#job { height:260px; font-family:inherit; font-size:14px; }
+  textarea#profile { height:220px; }
+  button { margin-top:14px; width:100%; padding:12px; border:0; border-radius:8px; background:var(--ink); color:#fff; font-size:15px; font-weight:600; cursor:pointer; }
+  button:disabled { opacity:.6; cursor:wait; }
+  .hint { color:var(--muted); font-size:13px; margin:4px 0 0; }
+  .badge { display:inline-block; padding:6px 14px; border-radius:999px; font-weight:700; font-size:16px; }
+  .b-strong { background:#e7f6ec; color:var(--green); } .b-good { background:#e8efff; color:var(--blue); }
+  .b-stretch { background:#fdecec; color:var(--red); } .b-unclear { background:#fff6e0; color:var(--amber); }
+  .reasons { margin:12px 0 0; padding-left:18px; }
+  table { width:100%; border-collapse:collapse; margin-top:16px; }
+  th, td { text-align:left; padding:10px 8px; border-top:1px solid var(--line); vertical-align:top; font-size:14px; }
+  th { font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:.03em; }
+  .st { font-weight:700; white-space:nowrap; }
+  .met { color:var(--green); } .not_met, .not_met_yet { color:var(--red); } .unclear { color:var(--amber); }
+  .src { color:var(--muted); font-size:12.5px; font-style:italic; margin-top:3px; }
+  .tag { font-size:11px; border:1px solid var(--line); border-radius:6px; padding:1px 6px; color:var(--muted); margin-left:6px; }
+  .live { margin-top:12px; padding:10px 12px; border-radius:8px; background:var(--bg); font-size:14px; }
+  .err { color:var(--red); white-space:pre-wrap; }
+  .empty { color:var(--muted); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Fit check</h1>
+  <p>The LLM reads the job posting once. Plain rules compare it with the profile and decide the label, with a reason for every requirement.</p>
+</header>
+<main>
+  <section class="card">
+    <label for="job">Job description</label>
+    <textarea id="job" placeholder="Paste the full job description here"></textarea>
+    <label for="url">Job link (optional)</label>
+    <input id="url" placeholder="https://… to check if the job is still open">
+    <p class="hint">Greenhouse and Lever links are checked through their public APIs. LinkedIn can't be checked automatically.</p>
+    <label for="profile">Candidate profile (JSON)</label>
+    <textarea id="profile"></textarea>
+    <button id="go">Check fit</button>
+  </section>
+  <section class="card" id="out"><p class="empty">The checklist and fit label will appear here.</p></section>
+</main>
+<script>
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const STATUS = { met:"Met", not_met:"Not met", not_met_yet:"Not met yet", unclear:"Unclear" };
+const BADGE = { "Strong fit":"b-strong", "Good fit":"b-good", "Stretch":"b-stretch", "Unclear":"b-unclear" };
+
+fetch("/api/profile/default").then(r => r.json()).then(p => { $("profile").value = JSON.stringify(p, null, 2); });
+
+$("go").onclick = async () => {
+  let profile;
+  try { profile = JSON.parse($("profile").value); }
+  catch (e) { $("out").innerHTML = `<p class="err">Profile is not valid JSON: ${esc(e.message)}</p>`; return; }
+  const body = { job_text: $("job").value, profile, job_url: $("url").value.trim() || null };
+  $("go").disabled = true; $("go").textContent = "Reading the posting…";
+  $("out").innerHTML = `<p class="empty">Extracting requirements. A local model can take 20–60 seconds the first time.</p>`;
+  try {
+    const r = await fetch("/api/check", { method:"POST", headers:{ "Content-Type":"application/json" }, body: JSON.stringify(body) });
+    const data = await r.json();
+    if (!r.ok) throw new Error(typeof data.detail === "string" ? data.detail : JSON.stringify(data.detail, null, 2));
+    render(data);
+  } catch (e) {
+    $("out").innerHTML = `<p class="err">${esc(e.message)}</p>`;
+  } finally {
+    $("go").disabled = false; $("go").textContent = "Check fit";
+  }
+};
+
+function render(d) {
+  const job = d.job || {};
+  const title = [job.title, job.company].filter(Boolean).join(" · ");
+  let h = `${title ? `<p style="margin:0 0 10px;color:var(--muted)">${esc(title)}</p>` : ""}`;
+  h += `<span class="badge ${BADGE[d.label]}">${esc(d.label)}</span>`;
+  h += `<ul class="reasons">${d.reasons.map(r => `<li>${esc(r)}</li>`).join("")}</ul>`;
+  if (d.liveness) {
+    const icon = { open:"🟢", closed:"🔴", unknown:"⚪" }[d.liveness.status] || "⚪";
+    h += `<div class="live">${icon} Listing: <b>${esc(d.liveness.status)}</b> · ${esc(d.liveness.detail)} · checked ${esc(d.liveness.checked_at)}</div>`;
+  }
+  h += `<table><thead><tr><th>Requirement</th><th>Status</th><th>Why</th></tr></thead><tbody>`;
+  for (const c of d.checks) {
+    const q = c.requirement;
+    const kind = q.hard ? (q.group ? `minimum · option ${esc(q.group)}` : "minimum") : "preferred";
+    h += `<tr><td><b>${esc(q.value)}</b><span class="tag">${esc(q.type)}</span><span class="tag">${kind}</span>
+            <div class="src">“${esc(q.source_text)}”</div></td>
+          <td class="st ${c.status}">${STATUS[c.status]}</td><td>${esc(c.reason)}</td></tr>`;
+  }
+  h += `</tbody></table>`;
+  if (d.dropped && d.dropped.length) {
+    h += `<p class="hint" style="margin-top:12px">Dropped ${d.dropped.length} requirement(s) whose quoted sentence was not found in the posting: ${d.dropped.map(x => esc(x.value)).join(", ")}</p>`;
+  }
+  $("out").innerHTML = h;
+}
+</script>
+</body>
+</html>

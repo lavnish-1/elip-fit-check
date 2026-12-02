@@ -1,0 +1,57 @@
+{
+  "title": "Machine Learning Intern",
+  "company": null,
+  "internships_count": false,
+  "requirements": [
+    {
+      "type": "degree",
+      "value": "Bachelor's degree",
+      "hard": true,
+      "group": null,
+      "degree_level": "bachelor",
+      "accepts_in_progress": true,
+      "min_years": null,
+      "source_text": "Pursuing a B.Tech or M.Tech in Computer Science"
+    },
+    {
+      "type": "skill",
+      "value": "Python",
+      "hard": true,
+      "group": null,
+      "degree_level": null,
+      "accepts_in_progress": false,
+      "min_years": null,
+      "source_text": "Good knowledge of Python"
+    },
+    {
+      "type": "skill",
+      "value": "Machine Learning",
+      "hard": true,
+      "group": null,
+      "degree_level": null,
+      "accepts_in_progress": false,
+      "min_years": null,
+      "source_text": "Basics of machine learning"
+    },
+    {
+      "type": "skill",
+      "value": "RAG",
+      "hard": false,
+      "group": null,
+      "degree_level": null,
+      "accepts_in_progress": false,
+      "min_years": null,
+      "source_text": "RAG"
+    },
+    {
+      "type": "skill",
+      "value": "FastAPI",
+      "hard": false,
+      "group": null,
+      "degree_level": null,
+      "accepts_in_progress": false,
+      "min_years": null,
+      "source_text": "FastAPI"
+    }
+  ]
+}

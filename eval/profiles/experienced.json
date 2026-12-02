@@ -1,0 +1,30 @@
+{
+  "name": "Experienced backend developer (synthetic)",
+  "degrees": [
+    {
+      "level": "bachelor",
+      "field": "Computer Science",
+      "status": "completed",
+      "end": "2022-06"
+    }
+  ],
+  "fulltime_months": 36,
+  "internship_months": 0,
+  "skills": [
+    "Java",
+    "Spring Boot",
+    "AWS",
+    "Kubernetes",
+    "Docker",
+    "SQL",
+    "Python",
+    "CI/CD",
+    "Terraform",
+    "React",
+    "TypeScript"
+  ],
+  "locations": [
+    "India",
+    "Remote"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "title": "Senior Backend Engineer",
+  "company": null,
+  "internships_count": false,
+  "requirements": [
+    {
+      "type": "degree",
+      "value": "Bachelor's degree",
+      "hard": true,
+      "group": null,
+      "degree_level": "bachelor",
+      "accepts_in_progress": false,
+      "min_years": null,
+      "source_text": "Bachelor's degree in Computer Science or equivalent"
+    },
+    {
+      "type": "experience",
+      "value": "5 years",
+      "hard": true,
+      "group": null,
+      "degree_level": null,
+      "accepts_in_progress": false,
+      "min_years": 5,
+      "source_text": "5+ years of professional software development experience"
+    },
+    {
+      "type": "skill",
+      "value": "Java",
+      "hard": true,
+      "group": null,
+      "degree_level": null,
+      "accepts_in_progress": false,
+      "min_years": null,
+      "source_text": "Expert in Java"
+    },
+    {
+      "type": "skill",
+      "value": "Kubernetes",
+      "hard": false,
+      "group": null,
+      "degree_level": null,
+      "accepts_in_progress": false,
+      "min_years": null,
+      "source_text": "Kubernetes"
+    },
+    {
+      "type": "skill",
+      "value": "AWS",
+      "hard": false,
+      "group": null,
+      "degree_level": null,
+      "accepts_in_progress": false,
+      "min_years": null,
+      "source_text": "AWS"
+    }
+  ]
+}

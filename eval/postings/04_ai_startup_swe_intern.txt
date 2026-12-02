@@ -1,0 +1,13 @@
+Software Engineer Intern - AI career startup (6 months, PPO)
+
+You'd build LLM-powered agents, recommendations and semantic search.
+
+They'll screen for:
+- Hands-on work with Python
+- Hands-on work with LLMs
+
+Good to have:
+- SQL
+- Embeddings
+- RAG pipelines
+- Docker

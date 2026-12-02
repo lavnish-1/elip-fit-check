@@ -1,0 +1,10 @@
+Machine Learning Intern (students), Gurugram
+
+Eligibility:
+- Pursuing a B.Tech or M.Tech in Computer Science
+- Good knowledge of Python
+- Basics of machine learning
+
+Good to have:
+- RAG
+- FastAPI

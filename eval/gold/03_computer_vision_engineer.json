@@ -1,0 +1,77 @@
+{
+  "title": "Software Engineer - Computer Vision",
+  "company": null,
+  "internships_count": false,
+  "requirements": [
+    {
+      "type": "degree",
+      "value": "Bachelor's degree",
+      "hard": true,
+      "group": null,
+      "degree_level": "bachelor",
+      "accepts_in_progress": false,
+      "min_years": null,
+      "source_text": "Bachelor's or Master's degree in Computer Science or a related field"
+    },
+    {
+      "type": "experience",
+      "value": "0 years",
+      "hard": true,
+      "group": null,
+      "degree_level": null,
+      "accepts_in_progress": false,
+      "min_years": 0,
+      "source_text": "0-1 years of experience"
+    },
+    {
+      "type": "skill",
+      "value": "Python",
+      "hard": true,
+      "group": null,
+      "degree_level": null,
+      "accepts_in_progress": false,
+      "min_years": null,
+      "source_text": "Proficiency in Python"
+    },
+    {
+      "type": "skill",
+      "value": "PyTorch",
+      "hard": false,
+      "group": null,
+      "degree_level": null,
+      "accepts_in_progress": false,
+      "min_years": null,
+      "source_text": "PyTorch"
+    },
+    {
+      "type": "skill",
+      "value": "TensorFlow",
+      "hard": false,
+      "group": null,
+      "degree_level": null,
+      "accepts_in_progress": false,
+      "min_years": null,
+      "source_text": "TensorFlow"
+    },
+    {
+      "type": "skill",
+      "value": "OpenCV",
+      "hard": false,
+      "group": null,
+      "degree_level": null,
+      "accepts_in_progress": false,
+      "min_years": null,
+      "source_text": "OpenCV"
+    },
+    {
+      "type": "skill",
+      "value": "Medical imaging",
+      "hard": false,
+      "group": null,
+      "degree_level": null,
+      "accepts_in_progress": false,
+      "min_years": null,
+      "source_text": "Experience with medical imaging datasets"
+    }
+  ]
+}

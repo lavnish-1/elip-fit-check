@@ -1,0 +1,18 @@
+{
+  "name": "Lavnish Kumar Singh",
+  "degrees": [
+    {"level": "bachelor", "field": "Computer Science and Engineering", "status": "completed", "end": "2024-05"},
+    {"level": "master", "field": "Computer Science and Engineering", "status": "in_progress", "end": "2027-06"}
+  ],
+  "fulltime_months": 0,
+  "internship_months": 16,
+  "skills": [
+    "Python", "JavaScript", "TypeScript", "C++", "Java", "SQL",
+    "React.js", "AngularJS", "FastAPI",
+    "TensorFlow", "YOLOv8", "OpenCV", "RAG", "Ollama", "ChromaDB", "LLMs",
+    "Machine Learning", "Computer Vision",
+    "HTML5", "CSS3", "RESTful APIs", "Azure", "Git", "Firebase",
+    "Data Structures & Algorithms", "Object-Oriented Programming"
+  ],
+  "locations": ["India", "Gurugram", "Bengaluru", "Remote"]
+}

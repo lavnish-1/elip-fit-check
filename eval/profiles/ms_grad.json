@@ -1,0 +1,32 @@
+{
+  "name": "Fresh Master's graduate in ML (synthetic)",
+  "degrees": [
+    {
+      "level": "bachelor",
+      "field": "Computer Science",
+      "status": "completed",
+      "end": "2023-05"
+    },
+    {
+      "level": "master",
+      "field": "Data Science",
+      "status": "completed",
+      "end": "2025-05"
+    }
+  ],
+  "fulltime_months": 0,
+  "internship_months": 0,
+  "skills": [
+    "Python",
+    "PyTorch",
+    "Machine Learning",
+    "Deep Learning",
+    "Statistics",
+    "SQL",
+    "NLP",
+    "LLMs"
+  ],
+  "locations": [
+    "India"
+  ]
+}

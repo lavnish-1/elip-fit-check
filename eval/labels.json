@@ -1,0 +1,152 @@
+[
+  {
+    "posting": "01_ai_engineer_masters_or_bachelors",
+    "profile": "lavnish",
+    "expected": "Stretch"
+  },
+  {
+    "posting": "01_ai_engineer_masters_or_bachelors",
+    "profile": "experienced",
+    "expected": "Good fit"
+  },
+  {
+    "posting": "01_ai_engineer_masters_or_bachelors",
+    "profile": "ms_grad",
+    "expected": "Strong fit"
+  },
+  {
+    "posting": "02_swe_ai_platforms_internships_count",
+    "profile": "lavnish",
+    "expected": "Good fit"
+  },
+  {
+    "posting": "02_swe_ai_platforms_internships_count",
+    "profile": "experienced",
+    "expected": "Strong fit"
+  },
+  {
+    "posting": "02_swe_ai_platforms_internships_count",
+    "profile": "ms_grad",
+    "expected": "Stretch"
+  },
+  {
+    "posting": "03_computer_vision_engineer",
+    "profile": "lavnish",
+    "expected": "Good fit"
+  },
+  {
+    "posting": "03_computer_vision_engineer",
+    "profile": "experienced",
+    "expected": "Good fit"
+  },
+  {
+    "posting": "03_computer_vision_engineer",
+    "profile": "ms_grad",
+    "expected": "Good fit"
+  },
+  {
+    "posting": "04_ai_startup_swe_intern",
+    "profile": "lavnish",
+    "expected": "Strong fit"
+  },
+  {
+    "posting": "04_ai_startup_swe_intern",
+    "profile": "experienced",
+    "expected": "Stretch"
+  },
+  {
+    "posting": "04_ai_startup_swe_intern",
+    "profile": "ms_grad",
+    "expected": "Good fit"
+  },
+  {
+    "posting": "05_senior_backend",
+    "profile": "lavnish",
+    "expected": "Stretch"
+  },
+  {
+    "posting": "05_senior_backend",
+    "profile": "experienced",
+    "expected": "Stretch"
+  },
+  {
+    "posting": "05_senior_backend",
+    "profile": "ms_grad",
+    "expected": "Stretch"
+  },
+  {
+    "posting": "06_research_scientist_phd",
+    "profile": "lavnish",
+    "expected": "Stretch"
+  },
+  {
+    "posting": "06_research_scientist_phd",
+    "profile": "experienced",
+    "expected": "Stretch"
+  },
+  {
+    "posting": "06_research_scientist_phd",
+    "profile": "ms_grad",
+    "expected": "Stretch"
+  },
+  {
+    "posting": "07_frontend_intern",
+    "profile": "lavnish",
+    "expected": "Good fit"
+  },
+  {
+    "posting": "07_frontend_intern",
+    "profile": "experienced",
+    "expected": "Good fit"
+  },
+  {
+    "posting": "07_frontend_intern",
+    "profile": "ms_grad",
+    "expected": "Stretch"
+  },
+  {
+    "posting": "08_data_scientist",
+    "profile": "lavnish",
+    "expected": "Stretch"
+  },
+  {
+    "posting": "08_data_scientist",
+    "profile": "experienced",
+    "expected": "Good fit"
+  },
+  {
+    "posting": "08_data_scientist",
+    "profile": "ms_grad",
+    "expected": "Good fit"
+  },
+  {
+    "posting": "09_us_work_authorization",
+    "profile": "lavnish",
+    "expected": "Unclear"
+  },
+  {
+    "posting": "09_us_work_authorization",
+    "profile": "experienced",
+    "expected": "Unclear"
+  },
+  {
+    "posting": "09_us_work_authorization",
+    "profile": "ms_grad",
+    "expected": "Unclear"
+  },
+  {
+    "posting": "10_ml_intern_students",
+    "profile": "lavnish",
+    "expected": "Strong fit"
+  },
+  {
+    "posting": "10_ml_intern_students",
+    "profile": "experienced",
+    "expected": "Stretch"
+  },
+  {
+    "posting": "10_ml_intern_students",
+    "profile": "ms_grad",
+    "expected": "Good fit"
+  }
+]

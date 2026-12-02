@@ -1,0 +1,14 @@
+Software Engineer - AI & Data Platforms, Hyderabad
+
+Build and operate the platform that our ML engineers use to train and serve models.
+
+Minimum Qualifications
+- Bachelor's degree in Computer Science, Computer Engineering, or a related technical discipline
+- 1-3 years of industry experience; internships, co-ops, research, and significant projects count
+- Strong programming skills in Python
+
+Preferred Qualifications
+- Experience with Kubernetes
+- Familiarity with Terraform
+- Experience building CI/CD pipelines
+- Exposure to model serving frameworks

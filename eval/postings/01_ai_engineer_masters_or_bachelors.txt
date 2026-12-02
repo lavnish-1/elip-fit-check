@@ -1,0 +1,17 @@
+Engineer, Artificial Intelligence - Semiconductor inspection company, Chennai
+
+You will join a machine learning group that develops algorithms and software to improve the performance of our wafer inspection tools.
+
+Responsibilities:
+- Analyze data and research the solution space
+- Prototype and validate algorithm concepts
+- Specify software requirements and productize algorithms
+
+Minimum Qualifications:
+- Master's level degree and 0 years related work experience
+- Bachelor's level degree and related work experience of 2 years
+
+Preferred:
+- Experience with machine learning
+- Strong Python programming
+- Data analysis skills

@@ -1,0 +1,10 @@
+Data Scientist, Bengaluru
+
+Minimum qualifications:
+- A Master's degree in a quantitative field, or a Bachelor's degree with at least 2 years of work experience in analytics
+- Python
+- SQL
+
+Preferred qualifications:
+- Statistics
+- A/B testing

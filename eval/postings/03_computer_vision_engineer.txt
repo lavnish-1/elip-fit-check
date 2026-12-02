@@ -1,0 +1,14 @@
+Software Engineer - Computer Vision, Bengaluru (Onsite)
+
+Train and evaluate deep learning models for medical imaging: segmentation, detection and classification.
+
+What we need:
+- Bachelor's or Master's degree in Computer Science or a related field
+- 0-1 years of experience
+- Proficiency in Python
+
+Nice to have:
+- PyTorch
+- TensorFlow
+- OpenCV
+- Experience with medical imaging datasets

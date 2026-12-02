@@ -1,0 +1,77 @@
+{
+  "title": "Data Scientist",
+  "company": null,
+  "internships_count": false,
+  "requirements": [
+    {
+      "type": "degree",
+      "value": "Master's degree",
+      "hard": true,
+      "group": "A",
+      "degree_level": "master",
+      "accepts_in_progress": false,
+      "min_years": null,
+      "source_text": "A Master's degree in a quantitative field, or a Bachelor's degree with at least 2 years of work experience in analytics"
+    },
+    {
+      "type": "degree",
+      "value": "Bachelor's degree",
+      "hard": true,
+      "group": "B",
+      "degree_level": "bachelor",
+      "accepts_in_progress": false,
+      "min_years": null,
+      "source_text": "A Master's degree in a quantitative field, or a Bachelor's degree with at least 2 years of work experience in analytics"
+    },
+    {
+      "type": "experience",
+      "value": "2 years",
+      "hard": true,
+      "group": "B",
+      "degree_level": null,
+      "accepts_in_progress": false,
+      "min_years": 2,
+      "source_text": "A Master's degree in a quantitative field, or a Bachelor's degree with at least 2 years of work experience in analytics"
+    },
+    {
+      "type": "skill",
+      "value": "Python",
+      "hard": true,
+      "group": null,
+      "degree_level": null,
+      "accepts_in_progress": false,
+      "min_years": null,
+      "source_text": "Python"
+    },
+    {
+      "type": "skill",
+      "value": "SQL",
+      "hard": true,
+      "group": null,
+      "degree_level": null,
+      "accepts_in_progress": false,
+      "min_years": null,
+      "source_text": "SQL"
+    },
+    {
+      "type": "skill",
+      "value": "Statistics",
+      "hard": false,
+      "group": null,
+      "degree_level": null,
+      "accepts_in_progress": false,
+      "min_years": null,
+      "source_text": "Statistics"
+    },
+    {
+      "type": "skill",
+      "value": "A/B testing",
+      "hard": false,
+      "group": null,
+      "degree_level": null,
+      "accepts_in_progress": false,
+      "min_years": null,
+      "source_text": "A/B testing"
+    }
+  ]
+}

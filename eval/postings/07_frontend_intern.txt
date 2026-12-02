@@ -1,0 +1,10 @@
+Frontend Engineering Intern, Remote
+
+Who can apply:
+- Currently pursuing or recently completed a Bachelor's or Master's degree
+- Experience with React
+- Experience with TypeScript
+
+Nice to have:
+- Next.js
+- Figma

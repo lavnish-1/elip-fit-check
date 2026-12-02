@@ -1,0 +1,9 @@
+Research Scientist, Machine Learning
+
+Requirements:
+- PhD in Machine Learning, Computer Science or a related field
+- Publications at top machine learning venues
+
+Preferred:
+- Deep learning
+- Python

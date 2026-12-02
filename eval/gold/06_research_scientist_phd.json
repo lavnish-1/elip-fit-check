@@ -1,0 +1,47 @@
+{
+  "title": "Research Scientist, Machine Learning",
+  "company": null,
+  "internships_count": false,
+  "requirements": [
+    {
+      "type": "degree",
+      "value": "PhD",
+      "hard": true,
+      "group": null,
+      "degree_level": "phd",
+      "accepts_in_progress": false,
+      "min_years": null,
+      "source_text": "PhD in Machine Learning, Computer Science or a related field"
+    },
+    {
+      "type": "other",
+      "value": "Publications at top ML venues",
+      "hard": true,
+      "group": null,
+      "degree_level": null,
+      "accepts_in_progress": false,
+      "min_years": null,
+      "source_text": "Publications at top machine learning venues"
+    },
+    {
+      "type": "skill",
+      "value": "Deep learning",
+      "hard": false,
+      "group": null,
+      "degree_level": null,
+      "accepts_in_progress": false,
+      "min_years": null,
+      "source_text": "Deep learning"
+    },
+    {
+      "type": "skill",
+      "value": "Python",
+      "hard": false,
+      "group": null,
+      "degree_level": null,
+      "accepts_in_progress": false,
+      "min_years": null,
+      "source_text": "Python"
+    }
+  ]
+}

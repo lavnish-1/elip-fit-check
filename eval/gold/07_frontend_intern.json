@@ -1,0 +1,57 @@
+{
+  "title": "Frontend Engineering Intern",
+  "company": null,
+  "internships_count": false,
+  "requirements": [
+    {
+      "type": "degree",
+      "value": "Bachelor's degree",
+      "hard": true,
+      "group": null,
+      "degree_level": "bachelor",
+      "accepts_in_progress": true,
+      "min_years": null,
+      "source_text": "Currently pursuing or recently completed a Bachelor's or Master's degree"
+    },
+    {
+      "type": "skill",
+      "value": "React",
+      "hard": true,
+      "group": null,
+      "degree_level": null,
+      "accepts_in_progress": false,
+      "min_years": null,
+      "source_text": "Experience with React"
+    },
+    {
+      "type": "skill",
+      "value": "TypeScript",
+      "hard": true,
+      "group": null,
+      "degree_level": null,
+      "accepts_in_progress": false,
+      "min_years": null,
+      "source_text": "Experience with TypeScript"
+    },
+    {
+      "type": "skill",
+      "value": "Next.js",
+      "hard": false,
+      "group": null,
+      "degree_level": null,
+      "accepts_in_progress": false,
+      "min_years": null,
+      "source_text": "Next.js"
+    },
+    {
+      "type": "skill",
+      "value": "Figma",
+      "hard": false,
+      "group": null,
+      "degree_level": null,
+      "accepts_in_progress": false,
+      "min_years": null,
+      "source_text": "Figma"
+    }
+  ]
+}

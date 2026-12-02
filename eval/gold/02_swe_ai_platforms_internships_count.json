@@ -1,0 +1,77 @@
+{
+  "title": "Software Engineer - AI & Data Platforms",
+  "company": null,
+  "internships_count": true,
+  "requirements": [
+    {
+      "type": "degree",
+      "value": "Bachelor's degree",
+      "hard": true,
+      "group": null,
+      "degree_level": "bachelor",
+      "accepts_in_progress": false,
+      "min_years": null,
+      "source_text": "Bachelor's degree in Computer Science, Computer Engineering, or a related technical discipline"
+    },
+    {
+      "type": "experience",
+      "value": "1 year",
+      "hard": true,
+      "group": null,
+      "degree_level": null,
+      "accepts_in_progress": false,
+      "min_years": 1,
+      "source_text": "1-3 years of industry experience; internships, co-ops, research, and significant projects count"
+    },
+    {
+      "type": "skill",
+      "value": "Python",
+      "hard": true,
+      "group": null,
+      "degree_level": null,
+      "accepts_in_progress": false,
+      "min_years": null,
+      "source_text": "Strong programming skills in Python"
+    },
+    {
+      "type": "skill",
+      "value": "Kubernetes",
+      "hard": false,
+      "group": null,
+      "degree_level": null,
+      "accepts_in_progress": false,
+      "min_years": null,
+      "source_text": "Experience with Kubernetes"
+    },
+    {
+      "type": "skill",
+      "value": "Terraform",
+      "hard": false,
+      "group": null,
+      "degree_level": null,
+      "accepts_in_progress": false,
+      "min_years": null,
+      "source_text": "Familiarity with Terraform"
+    },
+    {
+      "type": "skill",
+      "value": "CI/CD",
+      "hard": false,
+      "group": null,
+      "degree_level": null,
+      "accepts_in_progress": false,
+      "min_years": null,
+      "source_text": "Experience building CI/CD pipelines"
+    },
+    {
+      "type": "skill",
+      "value": "Model serving",
+      "hard": false,
+      "group": null,
+      "degree_level": null,
+      "accepts_in_progress": false,
+      "min_years": null,
+      "source_text": "Exposure to model serving frameworks"
+    }
+  ]
+}

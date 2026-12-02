@@ -1,0 +1,77 @@
+{
+  "title": "Engineer, Artificial Intelligence",
+  "company": null,
+  "internships_count": false,
+  "requirements": [
+    {
+      "type": "degree",
+      "value": "Master's degree",
+      "hard": true,
+      "group": "A",
+      "degree_level": "master",
+      "accepts_in_progress": false,
+      "min_years": null,
+      "source_text": "Master's level degree and 0 years related work experience"
+    },
+    {
+      "type": "experience",
+      "value": "0 years",
+      "hard": true,
+      "group": "A",
+      "degree_level": null,
+      "accepts_in_progress": false,
+      "min_years": 0,
+      "source_text": "Master's level degree and 0 years related work experience"
+    },
+    {
+      "type": "degree",
+      "value": "Bachelor's degree",
+      "hard": true,
+      "group": "B",
+      "degree_level": "bachelor",
+      "accepts_in_progress": false,
+      "min_years": null,
+      "source_text": "Bachelor's level degree and related work experience of 2 years"
+    },
+    {
+      "type": "experience",
+      "value": "2 years",
+      "hard": true,
+      "group": "B",
+      "degree_level": null,
+      "accepts_in_progress": false,
+      "min_years": 2,
+      "source_text": "Bachelor's level degree and related work experience of 2 years"
+    },
+    {
+      "type": "skill",
+      "value": "Machine Learning",
+      "hard": false,
+      "group": null,
+      "degree_level": null,
+      "accepts_in_progress": false,
+      "min_years": null,
+      "source_text": "Experience with machine learning"
+    },
+    {
+      "type": "skill",
+      "value": "Python",
+      "hard": false,
+      "group": null,
+      "degree_level": null,
+      "accepts_in_progress": false,
+      "min_years": null,
+      "source_text": "Strong Python programming"
+    },
+    {
+      "type": "skill",
+      "value": "Data analysis",
+      "hard": false,
+      "group": null,
+      "degree_level": null,
+      "accepts_in_progress": false,
+      "min_years": null,
+      "source_text": "Data analysis skills"
+    }
+  ]
+}
